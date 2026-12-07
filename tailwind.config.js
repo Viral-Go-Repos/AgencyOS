@@ -7,18 +7,32 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Inter', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
         display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
       },
       colors: {
-        bg: {
-          primary: '#080B14',
-          surface: '#111827',
+        surface: {
+          primary: '#FFFFFF',
+          secondary: '#F0F2F5',
+          subtle: '#F7F8FA',
         },
-        accent: {
-          primary: '#8B5CF6',
-          secondary: '#22D3EE',
+        brand: {
+          emerald: '#25D366',
+          emeraldHover: '#1EBE5D',
+          deepTeal: '#075E54',
+          teal: '#128C7E',
         },
+        ink: {
+          primary: '#111B21',
+          muted: '#54656F',
+        },
+        border: {
+          subtle: '#E9EDEF',
+        },
+      },
+      boxShadow: {
+        card: '0 2px 8px rgba(17, 27, 33, 0.06)',
+        elevated: '0 8px 24px rgba(17, 27, 33, 0.08)',
       },
     },
   },

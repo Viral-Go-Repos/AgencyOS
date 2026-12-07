@@ -3,17 +3,30 @@
 @tailwind utilities;
 
 :root {
-  --bg-primary: #080B14;
-  --bg-surface: #111827;
-  --accent-primary: #8B5CF6;
-  --accent-secondary: #22D3EE;
-  --text-main: #F8FAFC;
-  --text-muted: #94A3B8;
-  --border-subtle: rgba(255, 255, 255, 0.08);
+  color-scheme: light;
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F0F2F5;
+  --bg-subtle: #F7F8FA;
+  --accent-primary: #25D366;
+  --accent-primary-hover: #1EBE5D;
+  --accent-deep-teal: #075E54;
+  --accent-teal: #128C7E;
+  --text-main: #111B21;
+  --text-muted: #54656F;
+  --border-subtle: #E9EDEF;
+  --error-color: #D93025;
 }
 
 html {
   scroll-behavior: smooth;
-  background-color: #080B14;
-  color: #F8FAFC;
+  background-color: #FFFFFF;
+  color: #111B21;
+}
+
+@layer base {
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+    color: #111B21;
+  }
 }
