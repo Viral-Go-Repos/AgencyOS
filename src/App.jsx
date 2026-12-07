@@ -5,7 +5,8 @@ import {
   Bot, Mail, Calendar, MessageSquare, CreditCard, GitBranch, Video,
   Workflow, Building2, GraduationCap, HeartPulse, Landmark, Megaphone,
   Code2, Cpu, Palette, Star, ArrowUp, Check, Phone, MapPin,
-  FileText, Layers, TrendingUp, DollarSign, ExternalLink, MessageCircle
+  FileText, Layers, TrendingUp, DollarSign, ExternalLink, MessageCircle,
+  ShoppingBag, Home, Plane, Scale, Truck
 } from 'lucide-react';
 
 // International format without '+' or spaces (replace with your official WhatsApp Business number)
@@ -112,6 +113,61 @@ const INDUSTRIES_AND_AGENCIES = [
       'Multi-stage enterprise compliance & KYC checklists',
       'Encrypted client document portals & e-sign tracking',
       'Accurate revenue forecasting & partner commission splits',
+    ],
+  },
+  {
+    id: 'ecommerce',
+    label: 'E-Commerce & D2C',
+    icon: ShoppingBag,
+    headline: 'Convert store inquiries into high-LTV retention accounts',
+    points: [
+      'Shopify & WooCommerce order context synced inside WhatsApp threads',
+      'Automated abandoned-cart, COD & VIP restock follow-up flows',
+      'Multi-currency campaign attribution across Meta, Google & marketplaces',
+    ],
+  },
+  {
+    id: 'realestate',
+    label: 'Real Estate & PropTech',
+    icon: Home,
+    headline: 'Qualify property buyers and automate site-visit scheduling',
+    points: [
+      'Instant WhatsApp lead routing to area brokers & property advisors',
+      'Automated brochure sharing, viewing reminders & KYC document collection',
+      'Developer unit inventory, booking milestones & commission tracking',
+    ],
+  },
+  {
+    id: 'hospitality',
+    label: 'Travel & Hospitality',
+    icon: Plane,
+    headline: 'Turn booking inquiries into seamless, repeat guest journeys',
+    points: [
+      'Centralized itinerary approvals & WhatsApp concierge updates',
+      'Seasonal package pipelines with instant payment links (USD, INR, AED)',
+      'Vendor & partner coordination across hotels, tours & transfers',
+    ],
+  },
+  {
+    id: 'legal',
+    label: 'Legal & Accounting',
+    icon: Scale,
+    headline: 'Organize client retainers, filings, and compliance deadlines',
+    points: [
+      'Secure client document requests & automated deadline nudges',
+      'Matter-based task boards with billable hour & retainer tracking',
+      'Audit-ready communication logs & automated engagement letters',
+    ],
+  },
+  {
+    id: 'logistics',
+    label: 'Logistics & Supply Chain',
+    icon: Truck,
+    headline: 'Coordinate B2B freight quotes, onboarding & SLA updates',
+    points: [
+      'Automated RFQ intake and multi-lane quote comparison pipelines',
+      'Real-time shipment milestone alerts shared via client portals',
+      'Carrier vendor tracking, customs checklists & multi-currency billing',
     ],
   },
 ];
@@ -964,7 +1020,7 @@ export default function App() {
                 Tailored Workflows Across Agencies &amp; Industries
               </h2>
               <p className="mt-2 text-sm text-[#54656F]">
-                Serving Digital Agencies, Education, Healthcare, FinTech, and beyond.
+                Serving Digital Agencies, E-Commerce, Real Estate, Healthcare, FinTech, Legal, Logistics, and more.
               </p>
             </div>
 
@@ -1555,6 +1611,7 @@ export default function App() {
                 <li><a href="#solutions" className="hover:text-[#075E54]">Software &amp; AI Studios</a></li>
                 <li><a href="#solutions" className="hover:text-[#075E54]">Education &amp; EdTech</a></li>
                 <li><a href="#solutions" className="hover:text-[#075E54]">Healthcare &amp; FinTech</a></li>
+                <li><a href="#solutions" className="hover:text-[#075E54]">E-Commerce, Real Estate &amp; Logistics</a></li>
               </ul>
             </div>
 
